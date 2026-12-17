@@ -66,7 +66,7 @@
 
     <!-- version props -->
     <!-- version props can be updated using `mvn versions:update-properties` -->
-    <sdk-core-version>9.29.0</sdk-core-version>
+    <sdk-core-version>9.29.4</sdk-core-version>
     <testng-version>7.12.0</testng-version>
     <okhttp3-version>5.5.0</okhttp3-version>
     <surefire-version>3.6.0</surefire-version>
