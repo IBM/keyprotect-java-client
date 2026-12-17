@@ -1,3 +1,10 @@
+## [1.0.11](https://github.com/IBM/keyprotect-java-client/compare/1.0.10...1.0.11) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** bump sdk core due to vulns ([#66](https://github.com/IBM/keyprotect-java-client/issues/66)) ([b904c4b](https://github.com/IBM/keyprotect-java-client/commit/b904c4bdddb0044de7c6e4e949f2ec2ba5b0ebd9))
+
 ## [1.0.10](https://github.com/IBM/keyprotect-java-client/compare/1.0.9...1.0.10) (2026-10-16)
 
 
